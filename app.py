@@ -21,6 +21,8 @@ marmita.receber_nota('lucas', 5)
 #sushi.mostrar_cardapio()
 '''- FIM -'''
 
+
+
 def exibir_menu():
     print('AROMA DA CASA'.center(40))
     print('=' * 40)
@@ -33,7 +35,7 @@ def exibir_menu():
     print('7_ Sair')
 
 def sair():
-  print('ENCERRANDO O PROGRAMA!')
+  print('Encerrando o programa!')
     
 
 def escolher_opcao():
